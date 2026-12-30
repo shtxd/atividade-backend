@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nome": "Alanna Evangelista Viegas",
+    "email": "alanna.viegas@uepb.edu.br",
+    "senha": "Alanna@2026"
+  },
+  {
+    "id": 2,
+    "nome": "Luiz Felipe Ribeiro da Silva",
+    "email": "luiz.silva@uepb.edu.br",
+    "senha": "Luiz@2026"
+  },
+  {
+    "id": 3,
+    "nome": "José Ryan Bento do Nascimento",
+    "email": "jose.ryan@uepb.edu.br",
+    "senha": "Ryan@2026"
+  },
+  {
+    "id": 4,
+    "nome": "Nailton Jales Gomes Junior",
+    "email": "nailton.junior@uepb.edu.br",
+    "senha": "Nailton@2026"
+  },
+  {
+    "id": 5,
+    "nome": "Erik Carlos Monteiro dos Prazeres",
+    "email": "erik.prazeres@uepb.edu.br",
+    "senha": "Erik@2026"
+  }
+]

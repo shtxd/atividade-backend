@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Testar Login - Academia UEPB</title>
+</head>
+<body>
+    <h1>Teste do Login</h1>
+    <input type="email" id="email" placeholder="E-mail">
+    <input type="password" id="senha" placeholder="Senha">
+    <button id="btn-entrar">Entrar</button>
+    <button id="btn-excluir">Excluir plano 1</button>
+    <pre id="saida">Aguardando teste...</pre>
+    <script>
+        const saida = document.getElementById('saida');
+
+        document.getElementById('btn-entrar').addEventListener('click', async () => {
+            const resposta = await fetch('http://localhost:5000/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    email: document.getElementById('email').value,
+                    senha: document.getElementById('senha').value
+                })
+            });
+            const dados = await resposta.json();
+            saida.textContent = resposta.status + ' ' + JSON.stringify(dados);
+        });
+
+        document.getElementById('btn-excluir').addEventListener('click', async () => {
+            const resposta = await fetch('http://localhost:5000/planos/1', {
+                method: 'DELETE'
+            });
+            saida.textContent = 'DELETE: status ' + resposta.status;
+        });
+    </script>
+</body>
+</html>

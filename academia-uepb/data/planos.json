@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Plano Musculação",
+    "preco": 119.9,
+    "idadeMinima": 16,
+    "modalidade": "Musculação"
+  },
+  {
+    "id": 2,
+    "nome": "Plano Funcional",
+    "preco": 149.9,
+    "idadeMinima": 14,
+    "modalidade": "Treinamento funcional"
+  }
+]
